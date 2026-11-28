@@ -193,6 +193,7 @@ export default function JobCard({
           >
             <a
               href={`/company/${job.company
+                .trim()
                 .toLowerCase()
                 .replace(
                   /\s+/g,

@@ -33,7 +33,8 @@ export async function generateMetadata({
     jobs?.filter(
       (job) =>
         job.company
-          ?.toLowerCase()
+      ?.trim()
+          .toLowerCase()
           .replace(
             /\s+/g,
             "-"
@@ -111,7 +112,8 @@ export default async function CompanyPage({
     jobs?.filter(
       (job) =>
         job.company
-          ?.toLowerCase()
+      ?.trim()
+          .toLowerCase()
           .replace(
             /\s+/g,
             "-"

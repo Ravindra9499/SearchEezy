@@ -56,7 +56,8 @@ export default async function sitemap():
           .map(
             (job: any) =>
               job.company
-                ?.toLowerCase()
+            ?.trim()
+                .toLowerCase()
                 .replace(
                   /\s+/g,
                   "-"
