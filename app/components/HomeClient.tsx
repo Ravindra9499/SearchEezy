@@ -378,14 +378,16 @@ const [loading, setLoading] =
           "Arial, sans-serif",
       }}
     >
-      <Navbar
-        user={user}
-        role={role}
-        isAdmin={isAdmin}
-        resumeSearchEnabled={
-          resumeSearchEnabled
-        }
-      />
+      {authReady && (
+  <Navbar
+    user={user}
+    role={role}
+    isAdmin={isAdmin}
+    resumeSearchEnabled={
+      resumeSearchEnabled
+    }
+  />
+)}
 
       <SearchFilters
         searchTitle={
